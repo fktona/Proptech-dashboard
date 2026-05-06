@@ -64,7 +64,7 @@ export const FEATURED_LISTINGS = [
   {
     badge: "MOST CLICKED",
     title: "Urban Prime Plaza Premiere",
-    image: "/house1.png",
+    image: "/house.png",
     dotCount: 2,
   },
   {
