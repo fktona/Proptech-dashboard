@@ -16,7 +16,7 @@ export default function AmountCard({ amount, amountColor, subtext, gain, percent
       {gain ? <Icons.Gain color={amountColor} width={14} height={14} /> : <Icons.Loss color={amountColor} width={14} height={14} />}
         <span className='text-[10px] font-normal'
         style={{ color: amountColor }}
-        >{percentChange}</span>
+        >{percentChange}%</span>
         </div>
       </div>
     );

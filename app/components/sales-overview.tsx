@@ -1,6 +1,5 @@
 'use client';
-import React, { useState } from 'react'
-import { formatAmount } from '@/lib/format-amount';
+import { useState } from 'react'
 import { AMOUNT_DATA } from '@/data/dummy';
 import AmountCard from './shared/amount-card';
 import BarChart from './shared/bar-chart';
