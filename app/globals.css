@@ -3,24 +3,100 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* Brand */
+  --sec-green: #105B48;
+  --mint-green: #12B76A;
+  --teal: #14B8A6;
+  --deep-green: #176D58;
+  --blue: #4545FE;
+  --deep-blue: #2525E6;
+
+
+  /* Status */
+  --error-red: #F04438;
+
+  /* Text / Neutrals */
+  --text-black: #141414;
+  --black-alt: #191919;
+  --gray: #525252;
+  --deep-gray: #3D3D3D;
+  --near-black: #171717;
+  --dark: #0D0D0D;
+  --surface: #18181B;
+  --mid-gray: #606060;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-euclid), sans-serif;
+  --font-inter: var(--font-inter);
   --font-mono: var(--font-geist-mono);
+
+  /* Brand */
+  --color-sec-green: var(--sec-green);
+  --color-mint-green: var(--mint-green);
+  --color-teal: var(--teal);
+  --color-deep-green: var(--deep-green);
+  --color-blue: var(--blue);
+  --color-deep-blue: var(--deep-blue);
+
+  /* Status */
+  --color-error-red: var(--error-red);
+
+  /* Text / Neutrals */
+  --color-text-black: var(--text-black);
+  --color-black-alt: var(--black-alt);
+  --color-gray: var(--gray);
+  --color-deep-gray: var(--deep-gray);
+  --color-mid-gray: var(--mid-gray);
+  --color-near-black: var(--near-black);
+  --color-dark: var(--dark);
+  --color-surface: var(--surface);
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-euclid), sans-serif;
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes avatarBgHover {
+  0% {
+    background-color: rgba(255, 255, 255, 0);
+  }
+  55% {
+    background-color: rgba(255, 255, 255, 1);
+  }
+  100% {
+    background-color: rgba(255, 255, 255, 0.89);
+  }
+}
+
+@keyframes avatarBgHoverOut {
+  0% {
+    background-color: rgba(255, 255, 255, 0.89);
+  }
+  45% {
+    background-color: rgba(255, 255, 255, 1);
+  }
+  100% {
+    background-color: rgba(255, 255, 255, 0);
+  }
 }
